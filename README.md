@@ -1,2 +1,7 @@
-# azure-data-engineering-pipeline
-End-to-end Azure Data Engineering pipeline using PySpark, SQL, and Databricks for data ingestion, transformation, and processing workflows.
+
+---
+
+If you want next upgrade, I can also:
+- :contentReference[oaicite:0]{index=0}  
+- :contentReference[oaicite:1]{index=1}  
+- Or :contentReference[oaicite:2]{index=2} 🚀
